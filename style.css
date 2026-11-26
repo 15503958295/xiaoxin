@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft Yahei", sans-serif;
+}
+body {
+    background-color: #f0f6ff;
+    color: #333;
+}
+/* 导航栏 */
+nav {
+    background-color: #94c8ff;
+    text-align: center;
+    padding: 12px 0;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 15px;
+}
+nav a:hover {
+    color: #2266bb;
+}
+/* 轮播横幅 */
+.banner {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    position: relative;
+}
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: white;
+    text-align: center;
+}
+.banner-text h2 {
+    font-size: 28px;
+    margin-bottom:8px;
+}
+/* 容器 */
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+/* 卡片 */
+.card {
+    background: #ffffff;
+    border-radius:14px;
+    box-shadow: 0 2px 10px #cce0f5;
+    padding:20px;
+    margin-bottom:24px;
+}
+.card h3 {
+    text-align:center;
+    margin-bottom:16px;
+    color:#2266bb;
+}
+/* 网格布局 */
+.grid2 {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    gap:10px;
+}
+.grid3 {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:18px;
+}
+.grid6 {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:5px;
+}
+.grid6 img {
+    width:100%;
+    border-radius:8px;
+}
+/* 表单 */
+input,textarea {
+    width:100%;
+    padding:10px;
+    margin:8px 0 14px;
+    border:1px solid #b8d8ff;
+    border-radius:8px;
+}
+button {
+    width:100%;
+    padding:10px;
+    background:#73b3ff;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+button:hover {
+    background:#4898ee;
+}
+/* 底部 */
+footer {
+    text-align:center;
+    padding:16px;
+    background:#94c8ff;
+    color:#fff;
+    font-size:14px;
+    margin-top:40px;
+}
+

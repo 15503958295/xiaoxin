@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>在线留言 - 野原新之助的个人主页</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">首页</a>
+    <a href="life.html">生活日常</a>
+    <a href="hobby.html">我的爱好</a>
+    <a href="food.html">喜爱美食</a>
+    <a href="travel.html">旅行足迹</a>
+    <a href="message.html" class="active">在线留言</a>
+    <a href="login.html">登录</a>
+    <a href="register.html">注册</a>
+</nav>
+
+
+
+<div class="container">
+    <h2 class="page-title">在线留言</h2>
+    <div class="wrap">
+
+        <!-- 发表留言 -->
+        <div class="card">
+            <h3>发表留言</h3>
+            <form>
+                <div class="form-item">
+                    <label for="nick">昵称</label>
+                    <input type="text" id="nick" placeholder="请输入您的昵称">
+                </div>
+                <div class="form-item">
+                    <label for="email">邮箱（选填）</label>
+                    <input type="text" id="email" placeholder="请输入您的邮箱">
+                </div>
+                <div class="form-item">
+                    <label for="content">留言内容</label>
+                    <textarea id="content" placeholder="说点什么吧..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">&#9998; 发表留言</button>
+            </form>
+        </div>
+
+        <!-- 留言列表 -->
+        <div class="card">
+            <h3>留言列表</h3>
+            <div id="msgList">
+                <div class="msg-item">
+                    <div class="msg-head">
+                        <span class="name">樱田妮妮</span>
+                        <span class="time">2025-01-01 10:30</span>
+                    </div>
+                    <div class="content">小新，你的网页做得真不错！我们一起玩过家家吧！</div>
+                </div>
+                <div class="msg-item">
+                    <div class="msg-head">
+                        <span class="name">佐藤正男</span>
+                        <span class="time">2025-01-01 09:15</span>
+                    </div>
+                    <div class="content">小新，春日部防卫队集合啦！今天我们去哪里冒险？</div>
+                </div>
+                <div class="msg-item">
+                    <div class="msg-head">
+                        <span class="name">野原美伢</span>
+                        <span class="time">2026-01-01 08:00</span>
+                    </div>
+                    <div class="content">小新，妈妈看到你的网页了，做得很棒！但是别忘了写作业哦！</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>Copyright © 野原新之助的个人主页 All rights reserved</footer>
+
+</body>
+</html>
