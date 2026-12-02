@@ -6,14 +6,38 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-        <a href="index.html">首页</a >
-        <a href="life.html">生活日常</a >
-        <a href="hobby.html">我的爱好</a >
-        <a href="travel.html">旅行足迹</a >
-        <a href="message.html">在线留言</a >
-        <a href="login.html">登录</a >
-        <a href="register.html">注册</a >
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li class="dropdown">
+                <a href="life.html">生活日常</a>
+                <ul class="dropdown-menu">
+                    <li><a href="life.html">生活碎片</a></li>
+                    <li class="submenu">
+                        <a href="travel.html">旅行足迹</a>
+                        <ul class="submenu-list">
+                            <li><a href="travel.html">旅行相册</a></li>
+                            <li><a href="travel.html">旅行故事</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="hobby.html">我的爱好</a>
+                <ul class="dropdown-menu">
+                    <li><a href="hobby.html">兴趣爱好</a></li>
+                    <li><a href="hobby.html">快乐时光</a></li>
+                </ul>
+            </li>
+            <li><a href="message.html">在线留言</a></li>
+            <li class="dropdown">
+                <a href="login.html">用户中心</a>
+                <ul class="dropdown-menu">
+                    <li><a href="login.html">登录</a></li>
+                    <li><a href="register.html">注册</a></li>
+                </ul>
+            </li>
+        </ul>
     </nav>
     <div class="banner">
         <img src="F:\xiaoxin\image\5.jpg" alt="banner">

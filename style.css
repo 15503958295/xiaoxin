@@ -23,6 +23,51 @@ nav a {
 nav a:hover {
     color: #2266bb;
 }
+.main-nav {
+    position: relative;
+    z-index: 100;
+}
+.main-nav ul {
+    list-style: none;
+}
+.main-nav > ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main-nav li {
+    position: relative;
+}
+.main-nav li a {
+    display: block;
+    padding: 8px 12px;
+    margin: 0;
+}
+.dropdown-menu,
+.submenu-list {
+    display: none;
+    position: absolute;
+    min-width: 140px;
+    background: #94c8ff;
+    box-shadow: 0 4px 10px rgba(34,102,187,0.15);
+}
+.dropdown-menu {
+    top: 100%;
+    left: 0;
+}
+.dropdown-menu li {
+    width: 100%;
+}
+.dropdown:hover > .dropdown-menu,
+.submenu:hover > .submenu-list,
+.dropdown:focus-within > .dropdown-menu,
+.submenu:focus-within > .submenu-list {
+    display: block;
+}
+.submenu-list {
+    top: 0;
+    left: 100%;
+}
 /* 轮播横幅 */
 .banner {
     width: 100%;
@@ -45,6 +90,10 @@ nav a:hover {
 }
 .banner-text h2 {
     font-size: 28px;
+    margin-bottom:8px;
+}
+.banner-text h3 {
+    font-size: 20px;
     margin-bottom:8px;
 }
 /* 容器 */
@@ -116,4 +165,3 @@ footer {
     font-size:14px;
     margin-top:40px;
 }
-
