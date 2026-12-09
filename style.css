@@ -8,41 +8,54 @@ body {
     background-color: #f0f6ff;
     color: #333;
 }
-/* 导航栏 */
+
+
+/* 导航栏 .main-nav → ul → li → a */
+
 nav {
     background-color: #94c8ff;
     text-align: center;
     padding: 12px 0;
 }
+
 nav a {
     color: #fff;
-    text-decoration: none;
-    margin: 0 10px;
-    font-size: 15px;
+    text-decoration: none;/* 去掉链接默认下划线 */
+    font-size: 15px;/* a标签的字体大小 */
 }
+
 nav a:hover {
     color: #2266bb;
-}
+}/* 悬浮在a标签上时，a标签的颜色变为#2266bb */
+
 .main-nav {
     position: relative;
-    z-index: 100;
-}
+    z-index: 100;/* 层级更高 */
+}/* 让导航栏的层级更高，避免被其他元素覆盖 */
+
 .main-nav ul {
     list-style: none;
-}
+}/*去掉圆点*/
+
 .main-nav > ul {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    display: flex;/*让li标签在水平方向排成一行*/
+    justify-content: center;/*水平方向居中 */
+    align-items: center;/* 垂直方向居中 */
 }
+/* 导航一级列表整体居中、垂直居中排成一行 */
+
 .main-nav li {
     position: relative;
 }
+/* 让li标签相对于父元素ul定位，方便后续的下拉菜单定位 */
+
 .main-nav li a {
     display: block;
-    padding: 8px 12px;
+    padding: 8px 20px;
     margin: 0;
 }
+/* 让a标签占满整个li标签，变成块元素方便点击 */
+
 .dropdown-menu,
 .submenu-list {
     display: none;
@@ -51,90 +64,173 @@ nav a:hover {
     background: #94c8ff;
     box-shadow: 0 4px 10px rgba(34,102,187,0.15);
 }
+/* 让下拉菜单和子菜单默认隐藏，绝对定位，最小宽度为140px，背景色为#94c8ff，添加阴影效果 */
+
 .dropdown-menu {
     top: 100%;
     left: 0;
 }
-.dropdown-menu li {
-    width: 100%;
-}
+/* 让下拉菜单相对于父元素li定位，top为100%表示在li的下方，left为0表示左对齐 */
+
 .dropdown:hover > .dropdown-menu,
-.submenu:hover > .submenu-list,
-.dropdown:focus-within > .dropdown-menu,
-.submenu:focus-within > .submenu-list {
+.submenu:hover > .submenu-list {
     display: block;
 }
+/* 当鼠标悬停在.dropdown或.submenu上时，显示下拉菜单或子菜单 */
+
 .submenu-list {
     top: 0;
     left: 100%;
 }
+/* 让子菜单相对于父元素li定位，top为0表示与父元素顶部对齐，left为100%表示在父元素的右侧 */
+
+
+/* 面包屑导航 */
+.breadcrumb {
+    background: rgba(255, 255, 255, 0.75);
+    text-align: left;
+    padding: 10px 0;
+    border-bottom: 1px solid #d8e8fb;
+}
+/* 让面包屑导航的背景为半透明白色，文字左对齐，上下内边距为10px，底部有一条1px的边框 */
+
+.breadcrumb ol {
+    width: 80%;
+    max-width: 900px;
+    margin: 0 auto;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #557aa5;
+}
+/* 让面包屑导航的ol标签宽度为80%，最大宽度为900px，水平居中，去掉圆点，使用flex布局，换行显示，垂直居中，行间距为6px，字体大小为14px，颜色为#557aa5 */
+
+.breadcrumb li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+/* 让面包屑导航的li标签使用flex布局，垂直居中，行间距为6px */
+
+.breadcrumb li + li::before {
+    content: "›";
+    color: #9bb8d6;
+    font-size: 16px;
+}
+/* 让面包屑导航的li标签之间显示一个“›”符号，颜色为#9bb8d6，字体大小为16px */
+
+.breadcrumb a {
+    color: #2266bb;
+    font-size: inherit;
+}
+/* 让面包屑导航的a标签颜色为#2266bb，字体大小继承父元素 */
+
+.breadcrumb a:hover {
+    color: #144a8a;
+    text-decoration: underline;
+}
+/* 让面包屑导航的a标签悬停时颜色变为#144a8a，并添加下划线 */
+
+.breadcrumb [aria-current="page"] {
+    color: #557aa5;
+}
+/* 让面包屑导航中当前页面的文字颜色为#557aa5 */
+
+
 /* 轮播横幅 */
 .banner {
     width: 100%;
     height: 320px;
-    overflow: hidden;
+    overflow: hidden;/* 盒子里面内容超出这个宽高范围的部分，直接隐藏 */
     position: relative;
 }
+/* 让轮播横幅的宽度为100%，高度为320px，超出部分隐藏，方便后续的绝对定位 */
+
 .banner img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
+/*让图片宽度为100%，高度为100%，填满整个轮播横幅，并保持图片的宽高比不变*/
+
 .banner-text {
     position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%,-50%);
+    top: 50%;left: 50%;/*把这个盒子的**左上角**放到父容器中心点*/
+    transform: translate(-50%,-50%);/* 让盒子中心对准父容器中心*/
     color: white;
-    text-align: center;
+    text-align: center;/* 让文字居中 */
 }
+/* 让轮播横幅的文字绝对定位，放在父容器的中心点，颜色为白色，文字居中 */
+
 .banner-text h2 {
     font-size: 28px;
     margin-bottom:8px;
 }
+/* 让轮播横幅的标题字体大小为28px，底部外边距为8px */
+
 .banner-text h3 {
     font-size: 20px;
     margin-bottom:8px;
 }
+/* 让轮播横幅的副标题字体大小为20px，底部外边距为8px */
+
+
 /* 容器 */
 .container {
     width: 80%;
     max-width: 900px;
     margin: 30px auto;
 }
+
+
 /* 卡片 */
 .card {
     background: #ffffff;
-    border-radius:14px;
+    border-radius:14px;/* 圆角 */
     box-shadow: 0 2px 10px #cce0f5;
-    padding:20px;
+    padding:20px;/* 内边距 */
     margin-bottom:24px;
 }
+
+/* 卡片标题 */
 .card h3 {
     text-align:center;
     margin-bottom:16px;
     color:#2266bb;
 }
+
 /* 网格布局 */
 .grid2 {
     display: grid;
     grid-template-columns: 0.5fr 1fr;
     gap:10px;
 }
+/* 让.grid2类的元素使用网格布局，创建两列，第一列宽度为0.5fr，第二列宽度为1fr，行列之间的间距为10px */
+
 .grid3 {
     display: grid;
     grid-template-columns: repeat(3,1fr);
     gap:18px;
 }
+/* 让.grid3类的元素使用网格布局，创建三列，每列宽度均分剩余空间（1fr一份） */
+
 .grid6 {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap:5px;
+    display: grid;/* 将该元素设为网格容器 */
+    grid-template-columns: repeat(3,1fr);/* 创建 3 列，每一列宽度均分剩余空间（1fr一份） */
+    gap:5px;/* 网格行列之间的间距 */
 }
+/* 让.grid6类的元素使用网格布局，创建三列，每列宽度均分剩余空间（1fr一份），行列之间的间距为5px */
+
 .grid6 img {
     width:100%;
     border-radius:8px;
 }
+/* 让.grid6类的img标签宽度为100%，圆角为8px */
+
+
 /* 表单 */
 input,textarea {
     width:100%;
@@ -153,9 +249,11 @@ button {
     font-size:16px;
     cursor:pointer;
 }
+
 button:hover {
     background:#4898ee;
 }
+
 /* 底部 */
 footer {
     text-align:center;
@@ -165,3 +263,5 @@ footer {
     font-size:14px;
     margin-top:40px;
 }
+
+

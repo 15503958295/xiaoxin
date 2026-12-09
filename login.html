@@ -24,10 +24,6 @@
             </li>
             <li class="dropdown">
                 <a href="hobby.html">我的爱好</a>
-                <ul class="dropdown-menu">
-                    <li><a href="hobby.html">兴趣爱好</a></li>
-                    <li><a href="hobby.html">快乐时光</a></li>
-                </ul>
             </li>
             <li><a href="message.html">在线留言</a></li>
             <li class="dropdown">
@@ -39,18 +35,27 @@
             </li>
         </ul>
     </nav>
+    <nav class="breadcrumb" aria-label="面包屑">
+        <ol>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="login.html">用户中心</a></li>
+            <li aria-current="page">登录</li>
+        </ol>
+    </nav>
     <div class="banner">
-        <img src="F:\xiaoxin\image\5.jpg" alt="banner">
+        <img src="..\xiaoxin\image\5.jpg" alt="banner">
     </div>
     <div class="container" style="max-width:420px;">
         <div class="card">
             <div style="text-align:center">
-                <img width="100" src="F:\xiaoxin\image\5.jpg">
+
                 <h3>用户登录</h3>
             </div>
-            <input type="text" placeholder="请输入用户名">
-            <input type="password" placeholder="请输入密码">
-            <button>登录</button>
+            <form>
+                <input type="text" placeholder="请输入用户名" required>
+                <input type="password" placeholder="请输入密码" required>
+                <button type="submit">登录</button>
+            </form>
             <p style="text-align:center;margin-top:10px;"><a href="register.html" style="color:#4898ee;text-decoration:none;">还没有账号？立即注册</a ></p >
         </div>
     </div>
