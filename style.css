@@ -85,6 +85,7 @@ nav a:hover {
 /* 让子菜单相对于父元素li定位，top为0表示与父元素顶部对齐，left为100%表示在父元素的右侧 */
 
 
+
 /* 面包屑导航 */
 .breadcrumb {
     background: rgba(255, 255, 255, 0.75);
@@ -140,21 +141,21 @@ nav a:hover {
 /* 让面包屑导航中当前页面的文字颜色为#557aa5 */
 
 
-/* 轮播横幅 */
+/* 横幅 */
 .banner {
     width: 100%;
     height: 320px;
     overflow: hidden;/* 盒子里面内容超出这个宽高范围的部分，直接隐藏 */
     position: relative;
 }
-/* 让轮播横幅的宽度为100%，高度为320px，超出部分隐藏，方便后续的绝对定位 */
+/* 让横幅的宽度为100%，高度为320px，超出部分隐藏，方便后续的绝对定位 */
 
 .banner img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
-/*让图片宽度为100%，高度为100%，填满整个轮播横幅，并保持图片的宽高比不变*/
+/*让图片宽度为100%，高度为100%，填满整个横幅，并保持图片的宽高比不变*/
 
 .banner-text {
     position: absolute;
@@ -163,19 +164,19 @@ nav a:hover {
     color: white;
     text-align: center;/* 让文字居中 */
 }
-/* 让轮播横幅的文字绝对定位，放在父容器的中心点，颜色为白色，文字居中 */
+/* 让横幅的文字绝对定位，放在父容器的中心点，颜色为白色，文字居中 */
 
 .banner-text h2 {
     font-size: 28px;
     margin-bottom:8px;
 }
-/* 让轮播横幅的标题字体大小为28px，底部外边距为8px */
+/* 让横幅的标题字体大小为28px，底部外边距为8px */
 
 .banner-text h3 {
     font-size: 20px;
     margin-bottom:8px;
 }
-/* 让轮播横幅的副标题字体大小为20px，底部外边距为8px */
+/* 让横幅的副标题字体大小为20px，底部外边距为8px */
 
 
 /* 容器 */
@@ -194,6 +195,7 @@ nav a:hover {
     padding:20px;/* 内边距 */
     margin-bottom:24px;
 }
+/* 让卡片的背景为白色，圆角为14px，添加阴影效果，内边距为20px，底部外边距为24px */
 
 /* 卡片标题 */
 .card h3 {
@@ -201,6 +203,7 @@ nav a:hover {
     margin-bottom:16px;
     color:#2266bb;
 }
+/* 让卡片标题居中，底部外边距为16px，颜色为#2266bb */
 
 /* 网格布局 */
 .grid2 {
@@ -239,6 +242,8 @@ input,textarea {
     border:1px solid #b8d8ff;
     border-radius:8px;
 }
+/* 让input和textarea标签宽度为100%，内边距为10px，上外边距为8px，下外边距为14px，边框为1px实线，颜色为#b8d8ff，圆角为8px */
+
 button {
     width:100%;
     padding:10px;
@@ -249,10 +254,12 @@ button {
     font-size:16px;
     cursor:pointer;
 }
+/* 让button标签宽度为100%，内边距为10px，背景色为#73b3ff，文字颜色为白色，无边框，圆角为8px，字体大小为16px，鼠标悬停时显示手型光标 */
 
 button:hover {
     background:#4898ee;
 }
+/* 让button标签悬停时背景色变为#4898ee */
 
 /* 底部 */
 footer {
